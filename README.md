@@ -10,7 +10,7 @@ A modern and responsive **Cryptocurrency Landing Page** built using **HTML, CSS,
 
 ## 🌐 Live Demo
 
-🔗 **Live Website:** https://your-live-demo-link.com
+🔗 **Live Website:** https://cryptocurrency-website-gules.vercel.app/
 
 ---
 
@@ -64,7 +64,7 @@ Crypto-Currency-Landing-Page/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/crypto-currency-landing-page.git
+git clone https://github.com/bs-bhaskar/cryptocurrency-website.git
 ```
 
 ### Navigate to the Project
